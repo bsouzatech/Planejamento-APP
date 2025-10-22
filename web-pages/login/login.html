@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - StructCode</title>
+  <link rel="stylesheet" href="./login.css">
+</head>
+<body>
+  <div class="login-container">
+    <img src="../../assets/img/logo-structcode.png" alt="Logo StructCode" class="logo">
+    <h2 id="tituloForm">Faça Login</h2>
+
+    <!-- FORM LOGIN -->
+    <form id="loginForm">
+      <label for="usuario">E-mail</label>
+      <input type="email" id="usuario" placeholder="Digite seu e-mail" required>
+      
+      <label for="senha">Senha</label>
+      <input type="password" id="senha" placeholder="Digite sua senha" required>
+
+      <button type="button" onclick="validarLogin()">Entrar</button>
+      <p><a href="#" onclick="mostrarCadastro()">Criar uma conta</a></p>
+    </form>
+
+    <!-- FORM CADASTRO -->
+    <form id="cadastroForm" style="display: none;">
+      <label for="novoUsuario">Nome</label>
+      <input type="text" id="novoUsuario" placeholder="Seu nome" required>
+
+      <label for="novoEmail">E-mail</label>
+      <input type="email" id="novoEmail" placeholder="Seu e-mail" required>
+
+      <label for="novaSenha">Senha</label>
+      <input type="password" id="novaSenha" placeholder="Crie uma senha" required>
+
+      <label for="confirmarSenha">Confirmar Senha</label>
+      <input type="password" id="confirmarSenha" placeholder="Repita a senha" required>
+
+      <button type="button" onclick="criarConta()">Cadastrar</button>
+      <p><a href="#" onclick="mostrarLogin()">Voltar ao login</a></p>
+    </form>
+  </div>
+
+  <script src="./login.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel - StructCode</title>
+
+  <!-- Fonte Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome para ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="painel.css">
+</head>
+<body>
+  <div class="painel-container">
+
+    <!-- Topo -->
+    <header class="painel-top">
+      <div></div>
+      <div class="user-area">
+        <img src="../../assets/img/avatar-generico.png" alt="Avatar" class="avatar">
+        <span id="userName"></span>
+        <button onclick="logout()" class="logout-btn"><i class="fa-solid fa-right-from-bracket"></i> Sair</button>
+      </div>
+    </header>
+
+    <!-- Conteúdo -->
+    <main class="painel-content">
+      <h1>Bem-vindo!</h1>
+      <p>Olá, <span id="userGreeting">[Nome do Usuário]</span></p>
+
+      <!-- Cards -->
+      <div class="cards">
+        <div class="card" onclick="window.location.href='../projetos/criar.html'">
+          <i class="fa-solid fa-folder-plus"></i>
+          <p>Criar Novo Projeto</p>
+        </div>
+        <div class="card" onclick="window.location.href='../projetos/abrir.html'">
+          <i class="fa-solid fa-folder-open"></i>
+          <p>Abrir Projeto</p>
+        </div>
+        <div class="card" onclick="window.location.href='../presenca/controle.html'">
+          <i class="fa-solid fa-people-group"></i>
+          <p>Gerenciar Presenças</p>
+        </div>
+      </div>
+
+      <!-- Projetos recentes -->
+      <section class="recentes">
+        <h2>Projetos Recentes</h2>
+        <ul>
+          <li>Projeto Alfa - 01/03/2024</li>
+          <li>Planejamento Beta - 15/02/2024</li>
+          <li>Conferência Gama - 01/02/2024</li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- JS -->
+  <script src="painel.js"></script>
+</body>
+</html>
